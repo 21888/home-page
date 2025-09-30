@@ -1,0 +1,46 @@
+{
+  "title": "茶白の主页",
+  "description": "一个默默无闻的主页",
+  "keywords": "茶白,个人主页",
+  "author": "茶白",
+  "logo_img": "https://q1.qlogo.cn/g?b=qq&s=0&nk=7370260",
+  "logo_text_1": "11dz",
+  "logo_text_2": "cn",
+  "github": "21888",
+  "qq": "7370260",
+  "email": "7370260@qq.com",
+  "bilibili": "297336978",
+  "telegram": "",
+  "link_1": [
+    "https://blog.11dz.cn/",
+    "fa-solid fa-blog",
+    "博客"
+  ],
+  "link_2": [
+    "https://v.douyin.com//",
+    "fa-solid fa-cloud",
+    "抖音"
+  ],
+  "link_3": [
+    "https://music.11dz.cn/",
+    "fa-solid fa-music",
+    "音乐"
+  ],
+  "link_4": [
+    "https://nav.11dz.cn/",
+    "fa-solid fa-compass",
+    "起始页"
+  ],
+  "link_5": [
+    "https://web.11dz.cn/",
+    "fa-solid fa-book-bookmark",
+    "网址集"
+  ],
+  "link_6": [
+    "https://lab.11dz.cn/",
+    "fa-solid fa-flask",
+    "实验室"
+  ],
+  "Copyright_text": "茶白",
+  "beian": "鲁ICP备2020047548号-1"
+}
